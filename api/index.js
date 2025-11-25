@@ -13,11 +13,3 @@ module.exports = async (req, res) => {
         res.status(500).send('Internal Server Error');
     }
 };
-
-
-const bot = require("../bot");
-
-module.exports = (req, res) => {
-  bot.handleUpdate(req.body);
-  res.status(200).send("OK");
-};
